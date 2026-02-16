@@ -1,0 +1,10 @@
+
+sources:
+  - name: PUBLIC
+    database: AIRBNB
+    schema: PUBLIC
+
+    tables:
+      - name: listings
+      - name: bookings
+      - name: hosts
